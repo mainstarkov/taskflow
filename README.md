@@ -46,3 +46,13 @@ python3 taskflow.py clear
 ## Лицензия
 
 MIT
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/taskflow/).
+
+Терминальная утилита, HTTP-порт не требуется.
+
+```sh
+python3 taskflow.py list
+```

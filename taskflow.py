@@ -182,6 +182,7 @@ def main():
     p_done = sub.add_parser("done", help="mark task as completed")
     p_done.add_argument("id", type=int, help="task ID")
 
+    p_rm = sub.add_parser("remove", help="remove a task")
     p_rm.add_argument("id", type=int, help="task ID")
 
     p_list = sub.add_parser("list", help="show tasks")
