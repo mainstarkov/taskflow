@@ -1,5 +1,7 @@
 # 📝 TaskFlow
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=taskflow)**
+
 Консольный список задач с категориями, приоритетами и отметками выполнения. Задачи сохраняются в локальном JSON.
 
 [Открыть демо](https://mainstarkov.github.io/taskflow/)
